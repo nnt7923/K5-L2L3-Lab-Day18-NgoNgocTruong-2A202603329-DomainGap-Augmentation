@@ -1,0 +1,12 @@
+{
+  "note": "Giữ nguyên thu2, giảm ảnh mô phỏng xuống 50 để kiểm tra xu hướng ít synthetic thì AP50 thật cao hơn.",
+  "real": 1,
+  "synth": {
+    "count": 50
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

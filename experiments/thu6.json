@@ -1,0 +1,12 @@
+{
+  "note": "Giữ nguyên thu2, lặp ảnh thật 3 lần để ảnh thật không bị 100 ảnh mô phỏng lấn át.",
+  "real": 3,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
