@@ -1,0 +1,10 @@
+{
+  "note": "Giữ nguyên thu2, chỉ bật mosaic (augmentation nâng cao) để model thấy nhiều vật nhỏ và bối cảnh trộn hơn.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Giữ nguyên thu2, thêm một bản sao ảnh mô phỏng đổi màu theo ảnh train thật bằng FDA để thu hẹp khác biệt màu và kết cấu.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
